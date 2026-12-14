@@ -12,7 +12,7 @@
     "log_all": false,
     "actions": [
       {
-        "pattern": "^.*[\\\\/]([a-zA-Z0-9_]+)$",
+        "pattern": "^.*[\\\\/]([a-zA-Z0-9_]+|iconmngr\\._bp)$",
         "redirect": "patch/$1"
       }
      ]
